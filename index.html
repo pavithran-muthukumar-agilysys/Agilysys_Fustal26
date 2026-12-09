@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Teams, fixtures and event information for the Agilysys Futsal Challenge 2026.">
+    <title>Agilysys Futsal Challenge 2026</title>
+    <link rel="icon" type="image/png" href="./assets/img/agilysys-logo.png">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <span>AGILYSYS FUTSAL CHALLENGE <span class="utility-year">2026</span></span>
+        <span>RAMANUJAN INTELLION PARK <i></i> FUTSAL COURT</span>
+        <span>19 &amp; 21 DECEMBER</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#overview" aria-label="Agilysys Futsal Challenge home">
+        <img class="brand-logo" src="./assets/img/agilysys-logo.png" alt="Agilysys logo">
+        <span class="brand-copy">
+          <strong>AGILYSYS <b>FUTSAL CHALLENGE</b></strong>
+          <small>TEAMS IN ACTION · 2026</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Tournament sections">
+        <button class="nav-tab active" data-view="matches">Overview</button>
+        <button class="nav-tab" data-view="teams">Teams <span class="nav-count">20</span></button>
+        <button class="nav-tab" data-view="info">Event information</button>
+      </nav>
+    </header>
+
+    <main id="overview">
+      <section class="event-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-mark"></span> OFFICIAL TOURNAMENT CENTRE</p>
+          <h1>Futsal Challenge <span>2026</span></h1>
+          <p class="event-subtitle">Twenty teams. Two event days. All set for kick-off.</p>
+        </div>
+        <div class="event-status"><span class="status-indicator"></span><span>FIXTURES TO BE ANNOUNCED</span></div>
+      </section>
+
+      <section class="content-view active" id="view-matches">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">UPCOMING</p>
+            <h2>Match schedule</h2>
+          </div>
+          <span class="section-note">The draw and kick-off times are not confirmed yet.</span>
+        </div>
+
+        <div class="matchdays-grid">
+          <article class="matchday-card">
+            <div class="matchday-date">
+              <span class="matchday-weekday">SATURDAY</span>
+              <strong>19</strong>
+              <span class="matchday-month">DEC 2026</span>
+            </div>
+            <div class="matchday-details">
+              <span class="matchday-label">EVENT DAY 01</span>
+              <h3>Fixtures coming soon</h3>
+              <p>Match pairings and timings will be added after the draw.</p>
+            </div>
+            <span class="matchday-arrow" aria-hidden="true">→</span>
+          </article>
+          <article class="matchday-card">
+            <div class="matchday-date">
+              <span class="matchday-weekday">MONDAY</span>
+              <strong>21</strong>
+              <span class="matchday-month">DEC 2026</span>
+            </div>
+            <div class="matchday-details">
+              <span class="matchday-label">EVENT DAY 02</span>
+              <h3>Fixtures coming soon</h3>
+              <p>Match pairings and timings will be added after the draw.</p>
+            </div>
+            <span class="matchday-arrow" aria-hidden="true">→</span>
+          </article>
+        </div>
+
+        <div class="competition-layout">
+          <section class="teams-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">THE LINE-UP</p>
+                <h2>Teams in action</h2>
+              </div>
+              <span class="team-total"><strong id="stat-teams">20</strong> TEAMS</span>
+            </div>
+            <div id="teams-grid" class="teams-grid"></div>
+          </section>
+
+          <aside class="event-sidebar">
+            <section class="sidebar-card">
+              <p class="eyebrow">TOURNAMENT AT A GLANCE</p>
+              <dl class="event-facts">
+                <div><dt>DATES</dt><dd>19 &amp; 21 December 2026</dd></div>
+                <div><dt>VENUE</dt><dd>Ramanujan Intellion Park<br>Futsal Court</dd></div>
+                <div><dt>TEAMS</dt><dd>20 participating</dd></div>
+                <div><dt>WOMEN'S TEAMS</dt><dd><span id="stat-womens">2</span> included</dd></div>
+              </dl>
+              <p class="sidebar-footnote">The poster doesn't identify which teams are in the women's category.</p>
+            </section>
+            <section class="sidebar-card schedule-card">
+              <span class="schedule-icon" aria-hidden="true">01</span>
+              <div>
+                <span class="schedule-kicker">GROUPS &amp; FIXTURES</span>
+                <strong>To be confirmed</strong>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="content-view" id="view-teams">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE LINE-UP</p><h2>All 20 teams</h2></div>
+          <span class="section-note">Two women's teams are included in the tournament.</span>
+        </div>
+        <p class="team-gender-note">The event poster doesn't identify which teams are in the women's category.</p>
+        <div id="teams-grid-full" class="teams-grid teams-grid-full"></div>
+      </section>
+
+      <section class="content-view" id="view-info">
+        <div class="section-heading">
+          <div><p class="eyebrow">EVENT DETAILS</p><h2>Plan your matchday</h2></div>
+        </div>
+        <div class="info-grid">
+          <article class="info-card"><span class="info-number">01</span><h3>Event dates</h3><p>Saturday, 19 December 2026<br>Monday, 21 December 2026</p></article>
+          <article class="info-card"><span class="info-number">02</span><h3>Venue</h3><p>Ramanujan Intellion Park<br>Futsal Court</p></article>
+          <article class="info-card"><span class="info-number">03</span><h3>Teams</h3><p>20 teams, including two women's teams.</p></article>
+          <article class="info-card"><span class="info-number">04</span><h3>Fixtures</h3><p>Groups, match pairings and timings will be published when confirmed.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="team-sheet-dialog" class="team-sheet-dialog" aria-label="Team sheet">
+      <div id="team-sheet-content"></div>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>AGILYSYS FUTSAL CHALLENGE <span class="footer-divider">·</span> 2026</span>
+      <span>19 &amp; 21 DECEMBER <span class="footer-divider">·</span> RAMANUJAN INTELLION PARK</span>
+    </footer>
+  </body>
+</html>

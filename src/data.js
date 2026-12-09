@@ -1,0 +1,47 @@
+export const EVENT = {
+  name: "Agilysys Futsal Challenge",
+  dates: ["Saturday, 19 December 2026", "Monday, 21 December 2026"],
+  venue: "Ramanujan Intellion Park - Futsal Court",
+  teamCount: 20,
+  womensTeamCount: 2,
+};
+
+export const TEAMS = [
+  { code: "BER", name: "Berserk" },
+  { code: "BB", name: "Bigil Boys" },
+  { code: "DDF", name: "Deploy & Destroy FC" },
+  { code: "GUN", name: "Gunners" },
+  { code: "DO", name: "Drop Outs" },
+  { code: "FM", name: "Faka Madrid" },
+  {
+    code: "OCT",
+    name: "Octa Warriors",
+    logo: "./assets/img/teams/octa-warriors.png",
+    captain: "Abishek",
+    starters: [
+      { name: "Abishek", jerseyName: "AB", number: 17, position: "GK/DF", fieldSlot: "goalkeeper", captain: true },
+      { name: "Bharath", jerseyName: "BHAWIK", number: 18, position: "MF/AT", fieldSlot: "midfield-left" },
+      { name: "Pavithran", jerseyName: "PAVI", number: 12, position: "GK/DF", fieldSlot: "defender-left" },
+      { name: "SivaRanjith", jerseyName: "SIVA", number: 30, position: "DF/MF", fieldSlot: "defender-right" },
+      { name: "Pon Madhavan", jerseyName: "MADDY", number: 7, position: "MF/AT", fieldSlot: "midfield-right" },
+      { name: "Gangadharan", jerseyName: "SATHISH", number: 25, position: "MF/AT", fieldSlot: "attacker" },
+    ],
+    alternates: [
+      { name: "Ram Kumar", jerseyName: "RAM", number: 10, position: "DF/MF" },
+      { name: "Vijay", jerseyName: "VIJAY", number: 66, position: "DF/MF" },
+    ],
+  },
+  { code: "PP", name: "POS Pass" },
+  { code: "INV", name: "Invictus" },
+  { code: "TT", name: "Tikki-Takka" },
+  { code: "MUU", name: "Man Un-United" },
+  { code: "OG", name: "OG" },
+  { code: "UFC", name: "United FC" },
+  { code: "SLS", name: "Sunday League Strikers" },
+  { code: "UTD", name: "United" },
+  { code: "PHX", name: "Phoenix FC" },
+  { code: "RM", name: "Real Madrasc" },
+  { code: "RMA", name: "Reel Madras" },
+  { code: "INF", name: "Inferno FC" },
+  { code: "MK", name: "Misskicks" },
+];
